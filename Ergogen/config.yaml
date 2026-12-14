@@ -1,0 +1,57 @@
+
+points:
+    key.tags:
+        -key
+    zones:
+        main:
+            anchor:
+                shift: [50,-75]
+            columns:
+                c0:      
+                c1.key:
+                        spread: u+1
+                        stagger: 0.5u
+                        splay: -5
+                c2.key.stagger: .4U 
+                c3.key.stagger: -.5U 
+                c4.key.stagger: -.1U 
+            rows:
+                r2:
+                r1:
+                r0:
+        thumbcluster:
+            anchor:
+                ref: main_c3_r2
+                shift: [3,-1.2u]
+            columns:
+                c0.key:
+                        shift: [-3,-1]
+                        splay: -15
+                c1.key:
+                        shift: [12,3]
+                        width: 2u
+                        splay: 27
+            rows:
+                r0:
+        thumbfan:  
+            anchor:
+                ref: thumbcluster_c1_r0
+                shift: [-u, -(u+1)]
+            columns:
+                c0.key:
+                        shift: [-15,5]
+                        rotate: -26
+                c1.key:
+                        shift: [-1,0]
+                        width: 2u 
+            rows:
+                r0:
+        micro:
+            anchor:
+                ref: main_c4_r0
+                shift: [u/2 + 18/2 + 1.6, u/2 - 22.5/2]
+
+outlines:
+
+
+pcb:
