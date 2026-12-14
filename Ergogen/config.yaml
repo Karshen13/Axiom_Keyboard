@@ -9,11 +9,15 @@ points:
             columns:
                 c0:      
                 c1.key:
-                        spread: u+1
-                        stagger: 0.5u
-                        splay: -5
-                c2.key.stagger: .4U 
-                c3.key.stagger: -.5U 
+                    spread: u+1
+                    stagger: 0.5u+12
+                    splay: -5
+                c2.key:
+                    stagger: .4U-3 
+                    spread: u+6
+                c3.key:
+                    stagger: -.5u+5
+                    spread: u+3
                 c4.key.stagger: -.1U 
             rows:
                 r2:
