@@ -13,11 +13,13 @@ points:
                     stagger: 0.5u+12
                     splay: -5
                 c2.key:
-                    stagger: .4U-3 
-                    spread: u+6
+                    stagger: .4U-3
+                    splay: -5 
+                    spread: u+4
                 c3.key:
                     stagger: -.5u+5
                     spread: u+3
+                    splay: -3
                 c4.key.stagger: -.1U 
             rows:
                 r2:
