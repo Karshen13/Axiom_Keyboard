@@ -10,7 +10,7 @@ points:
                 c0:      
                 c1.key:
                     spread: u+1
-                    stagger: 0.5u+12
+                    stagger: 12
                     splay: -5
                 c2.key:
                     stagger: .4U-3
